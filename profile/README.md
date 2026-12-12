@@ -4,7 +4,7 @@
 
 <h2 align="center">Back to the Future</h2>
 
-<p align="center">A Lisp machine in Rust with live images, GPU rendering and first-class agent orchestration.</p>
+<p align="center">A Lisp machine in Rust with a Smalltalk-inspired live image and first-class agent orchestration.</p>
 
 <p align="center">
   <a href="https://romacs.pages.dev/">Website</a> ·
