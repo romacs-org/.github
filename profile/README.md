@@ -7,8 +7,8 @@
 <p align="center">A Lisp machine in Rust with a Smalltalk-inspired live image and first-class agent orchestration.</p>
 
 <p align="center">
-  <a href="https://romacs.pages.dev/">Website</a> ·
-  <a href="https://romacs.pages.dev/extensions/">Extensions</a> ·
+  <a href="https://romacs.org/">Website</a> ·
+  <a href="https://romacs.org/extensions/">Extensions</a> ·
   <a href="https://github.com/romacs-org/romacs/releases">Releases</a> ·
-  <a href="https://romacs.pages.dev/llms.txt">Agent Guide</a>
+  <a href="https://romacs.org/llms.txt">Agent Guide</a>
 </p>
