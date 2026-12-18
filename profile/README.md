@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/romacs-org/romacs"><img src="https://raw.githubusercontent.com/romacs-org/.github/main/profile/romacs.gif" width="160" alt="Romacs"></a>
+  <a href="https://github.com/romacs-org/romacs"><img src="https://raw.githubusercontent.com/romacs-org/.github/main/profile/romacs.svg" width="160" alt="Romacs"></a>
 </p>
 
 <h2 align="center">Back to the Future</h2>
